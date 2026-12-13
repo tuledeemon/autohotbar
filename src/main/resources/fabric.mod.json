@@ -8,7 +8,7 @@
 		"_Umut"
 	],
 	"contact": {},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"environment": "client",
 	"icon": "assets/autohotbar/icon.png",
 	"entrypoints": {
