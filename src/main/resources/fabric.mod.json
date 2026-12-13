@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "autohotbar",
+	"version": "${version}",
+	"name": "AutoHotbar",
+	"description": "Two-in-one hotbar helper. Auto mode rearranges your hotbar from priority-ordered rules with one keybind. Manual mode tints and labels matching items in your inventory with your hotbar keybind names.",
+	"authors": [
+		"_Umut"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"environment": "client",
+	"icon": "assets/autohotbar/icon.png",
+	"entrypoints": {
+		"client": [
+			"com.skript.autohotbar.client.AutoHotbarClient"
+		],
+		"modmenu": [
+			"com.skript.autohotbar.client.modmenu.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		{
+			"config": "autohotbar.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
+
